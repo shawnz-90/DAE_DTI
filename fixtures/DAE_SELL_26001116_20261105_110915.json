@@ -1,0 +1,299 @@
+{
+    "DraftName": "V26001116",
+    "SubmittedDraftOfEADESAD": {
+        "ConsigneeTrader": {
+            "Traderid": "DK34578141300",
+            "TraderName": "VINTAGE ONLY APS",
+            "City": "SVENDBORG",
+            "Postcode": "5700",
+            "StreetName": "Brydegaardsvej 8A",
+            "Country": "DK"
+        },
+    "DeliveryPlaceTrader": {
+      "Traderid": "DK34578141301",
+      "TraderName": "XXX",
+      "City": "XXX",
+      "Postcode": "XXX",
+      "StreetName": "XXX"
+    },
+        "ExportCountryDestination": null,
+        "ConsignorTrader": {
+            "TraderExciseNumber": "FR001117E0337"
+        },
+        "PlaceOfDispatchTrader": {
+            "TraderName": "D\u00E9p\u00F4t STE MARIE",
+            "ReferenceOfTaxWarehouse": "FR101117E0337",
+            "City": "STE MARIE LA BLANCHE",
+            "Postcode": "21200",
+            "StreetName": " 5 rue du Champ du Bois"
+        },
+        "Dispatchimportoffice": null,
+        "ComplementConsigneeTrader": null,
+
+        "DeliveryPlaceCustomsOffice": null,
+        "FirstTransporterTrader": {
+            "TraderName": "DHL",
+            "City": "LYON CEDEX 20",
+            "Postcode": "69841",
+            "StreetName": "TSA 61328"
+        },
+        "TransportDetails": [
+            {
+                "ComplementaryInformation": null,
+                "IdentityOfTransportUnits": "GROUPAGE",
+                "SealInformation": null,
+                "TransportUnitCode": "2"
+            }
+        ],
+        "DocumentCertificate": [
+            {
+                "DocumentDescription": {
+                    "_content_": "Le pr\u00E9sent document vaut attestation d'appellation d'origine prot\u00E9g\u00E9e : PDO-FR-A0739,PDO-FR-A0650,PDO-FR-A0659,PDO-FR-A0193.",
+                    "__language": "fr"
+                },
+                "ReferenceOfDocument": {
+                    "_content_": "26001116",
+                    "__language": "fr"
+                }
+            }
+        ],
+        "EadEsad": {
+            "DateOfDispatch": "2026-11-04",
+            "InvoiceDate": "2026-11-04",
+            "InvoiceNumber": "26000541",
+            "LocalReferenceNumber": "V26001116",
+            "OriginTypeCode": 1,
+            "TimeOfDispatch": "11:00:00"
+        },
+        "HeaderEadEsad": {
+            "DestinationTypeCode": 1,
+            "JourneyTime": "D15",
+            "TransportArrangement": 2
+        },
+        "TransportMode": {
+            "ComplementaryInformation": null,
+            "TransportModeCode": "3"
+        },
+        "MovementGuarantee": {
+            "GuarantorTypeCode": 1
+        },
+        "BodyEadEsad": [
+            {
+                "GrossMass": "1.50",
+                "NetMass": "0.75",
+                "AlcoholicStrengthByVolumeInPercentage": "11.50",
+                "BrandNameOfProducts": null,
+                "DesignationOfOrigin": {
+                    "_content_": "BOURGOGNE ALIGOTE",
+                    "__language": "fr"
+                },
+                "IndependentSmallProducersDeclaration": null,
+                "FiscalMarkUsedFlag": 0,
+                "CodeCompl": "7525",
+                "Quantity": "0.75",
+                "BodyRecordUniqueReference": "1",
+                "CommercialDescription": {
+                    "_content_": "1 (6 btles par Carton ) x ROMAIN PERTUZOT Bourgogne Aligot\u00E9 BA d'Evelyne 2024 - Lot 67801",
+                    "__language": "fr"
+                },
+                "ExciseProductCode": "W200",
+                "FiscalMark": null,
+                "CnCode": "22042113",
+                "WineProduct": {
+                    "OtherInformation": null,
+                    "WineGrowingZoneCode": "3",
+                    "WineProductCategory": "3"
+                },
+                "Package": [
+                    {
+                        "KindOfPackages": "CT",
+                        "NumberOfPackages": "1",
+                        "SealInformation": null
+                    }
+                ],
+                "MaturationPeriodOrAgeOfProducts": null
+            },
+            {
+                "GrossMass": "1.50",
+                "NetMass": "0.75",
+                "AlcoholicStrengthByVolumeInPercentage": "11.50",
+                "BrandNameOfProducts": null,
+                "DesignationOfOrigin": {
+                    "_content_": "BOURGOGNE HAUTES COTES DE BEAUNE BLANC",
+                    "__language": "fr"
+                },
+                "IndependentSmallProducersDeclaration": null,
+                "FiscalMarkUsedFlag": 0,
+                "CodeCompl": "7522",
+                "Quantity": "0.75",
+                "BodyRecordUniqueReference": "2",
+                "CommercialDescription": {
+                    "_content_": "1 (6 btles par Carton ) x ROMAIN PERTUZOT Bourgogne Hautes C\u00F4tes de Beaune Chardonnay 2024 - Lot 61640",
+                    "__language": "fr"
+                },
+                "ExciseProductCode": "W200",
+                "FiscalMark": null,
+                "CnCode": "22042113",
+                "WineProduct": {
+                    "OtherInformation": null,
+                    "WineGrowingZoneCode": "3",
+                    "WineProductCategory": "3"
+                },
+                "Package": [
+                    {
+                        "KindOfPackages": "CT",
+                        "NumberOfPackages": "1",
+                        "SealInformation": null
+                    }
+                ],
+                "MaturationPeriodOrAgeOfProducts": null
+            },
+            {
+                "GrossMass": "1.50",
+                "NetMass": "0.75",
+                "AlcoholicStrengthByVolumeInPercentage": "12.50",
+                "BrandNameOfProducts": null,
+                "DesignationOfOrigin": {
+                    "_content_": "CHOREY-LES-BEAUNE BLANC",
+                    "__language": "fr"
+                },
+                "IndependentSmallProducersDeclaration": null,
+                "FiscalMarkUsedFlag": 0,
+                "CodeCompl": "2234",
+                "Quantity": "0.75",
+                "BodyRecordUniqueReference": "3",
+                "CommercialDescription": {
+                    "_content_": "1 (6 btles par Carton ) x ROMAIN PERTUZOT Chorey Les Beaune \"Les Petits Champs Longs\"Blanc 2025 - Lot 67803",
+                    "__language": "fr"
+                },
+                "ExciseProductCode": "W200",
+                "FiscalMark": null,
+                "CnCode": "22042113",
+                "WineProduct": {
+                    "OtherInformation": null,
+                    "WineProductCategory": "3"
+                },
+                "Package": [
+                    {
+                        "KindOfPackages": "CT",
+                        "NumberOfPackages": "1",
+                        "SealInformation": null
+                    }
+                ],
+                "MaturationPeriodOrAgeOfProducts": null
+            },
+            {
+                "GrossMass": "1.50",
+                "NetMass": "0.75",
+                "AlcoholicStrengthByVolumeInPercentage": "12.00",
+                "BrandNameOfProducts": null,
+                "DesignationOfOrigin": {
+                    "_content_": "BOURGOGNE HAUTES COTES DE BEAUNE ROUGE",
+                    "__language": "fr"
+                },
+                "IndependentSmallProducersDeclaration": null,
+                "FiscalMarkUsedFlag": 0,
+                "CodeCompl": "6398",
+                "Quantity": "0.75",
+                "BodyRecordUniqueReference": "4",
+                "CommercialDescription": {
+                    "_content_": "1 (6 btles par Carton ) x ROMAIN PERTUZOT Bourgogne Hautes C\u00F4tes de Beaune Pinot Noir 2024 - Lot 64076",
+                    "__language": "fr"
+                },
+                "ExciseProductCode": "W200",
+                "FiscalMark": null,
+                "CnCode": "22042143",
+                "WineProduct": {
+                    "OtherInformation": null,
+                    "WineGrowingZoneCode": "3",
+                    "WineProductCategory": "3"
+                },
+                "Package": [
+                    {
+                        "KindOfPackages": "CT",
+                        "NumberOfPackages": "1",
+                        "SealInformation": null
+                    }
+                ],
+                "MaturationPeriodOrAgeOfProducts": null
+            },
+            {
+                "GrossMass": "1.50",
+                "NetMass": "0.75",
+                "AlcoholicStrengthByVolumeInPercentage": "13.00",
+                "BrandNameOfProducts": null,
+                "DesignationOfOrigin": {
+                    "_content_": "CHOREY-LES-BEAUNE ROUGE\/CHOREY-LES-BEAUNE COTE DE BEAUNE",
+                    "__language": "fr"
+                },
+                "IndependentSmallProducersDeclaration": null,
+                "FiscalMarkUsedFlag": 0,
+                "CodeCompl": "2330",
+                "Quantity": "0.75",
+                "BodyRecordUniqueReference": "5",
+                "CommercialDescription": {
+                    "_content_": "1 (6 btles par Carton ) x ROMAIN PERTUZOT Chorey Les Beaune Les Beaumonts Rouge 2023 - Lot 61636",
+                    "__language": "fr"
+                },
+                "ExciseProductCode": "W200",
+                "FiscalMark": null,
+                "CnCode": "22042143",
+                "WineProduct": {
+                    "OtherInformation": null,
+                    "WineGrowingZoneCode": "3",
+                    "WineProductCategory": "3"
+                },
+                "Package": [
+                    {
+                        "KindOfPackages": "CT",
+                        "NumberOfPackages": "1",
+                        "SealInformation": null
+                    }
+                ],
+                "MaturationPeriodOrAgeOfProducts": null
+            },
+            {
+                "GrossMass": "1.50",
+                "NetMass": "0.75",
+                "AlcoholicStrengthByVolumeInPercentage": "13.00",
+                "BrandNameOfProducts": null,
+                "DesignationOfOrigin": {
+                    "_content_": "POMMARD",
+                    "__language": "fr"
+                },
+                "IndependentSmallProducersDeclaration": null,
+                "FiscalMarkUsedFlag": 0,
+                "CodeCompl": "2344",
+                "Quantity": "0.75",
+                "BodyRecordUniqueReference": "6",
+                "CommercialDescription": {
+                    "_content_": "1 (6 btles par Carton ) x ROMAIN PERTUZOT Pommard Les Vignots 2023 - Lot 65991",
+                    "__language": "fr"
+                },
+                "ExciseProductCode": "W200",
+                "FiscalMark": null,
+                "CnCode": "22042143",
+                "WineProduct": {
+                    "OtherInformation": null,
+                    "WineGrowingZoneCode": "3",
+                    "WineProductCategory": "3"
+                },
+                "Package": [
+                    {
+                        "KindOfPackages": "CT",
+                        "NumberOfPackages": "1",
+                        "SealInformation": null
+                    }
+                ],
+                "MaturationPeriodOrAgeOfProducts": null
+            }
+        ],
+        "Attributes": {
+            "DeferredSubmissionFlag": 0,
+            "SubmissionMessageType": 1
+        },
+        "CompetentAuthorityDispatchOffice": {
+            "ReferenceNumber": "FR859241"
+        }
+    }
+}

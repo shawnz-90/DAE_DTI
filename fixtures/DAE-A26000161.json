@@ -1,0 +1,534 @@
+{
+  "DraftName": "A26000161",
+  "SubmittedDraftOfEADESAD": {
+    "DocumentCertificate": [
+      {
+        "DocumentDescription": {
+          "_content_": "Le présent document vaut attestation d'appellation d'origine protégée : PDO-FR-A650,PDO-FR-A0589,PDO-FR-A0718,PDO-FR-A1021,PDO-FR-A0308,PDO-FR-A0571,PDO-FR-A0650,PDO-FR-A0193.",
+          "__language": "fr"
+        },
+        "ReferenceOfDocument": {
+          "_content_": "26000161",
+          "__language": "fr"
+        }
+      }
+    ],
+    "MovementGuarantee": {
+      "GuarantorTypeCode": 1
+    },
+    "PlaceOfDispatchTrader": {
+      "TraderName": "DIRECT DOMAINES DISTRIBUTION",
+      "ReferenceOfTaxWarehouse": "FR005086E0024",
+      "City": "MEURSANGES",
+      "Postcode": "21200",
+      "StreetName": "Route de Géanges - Château de  Laborde LABORDE AU CHATEAU"
+    },
+    "FirstTransporterTrader": {
+      "TraderName": "Beaune Logistique Services",
+      "City": "BEAUNE",
+      "Postcode": "21200",
+      "StreetName": "ZI BEAUNE/VIGNOLES"
+    },
+    "DeliveryPlaceTrader": {
+      "Traderid": "FR001117E0337",
+      "TraderName": "DIRECT DOMAINES DISTRIBUTION",
+      "City": "MEURSANGES",
+      "Postcode": "21200",
+      "StreetName": "Route de Géanges - Château de  Laborde LABORDE AU CHATEAU"
+    },
+    "DeliveryPlaceCustomsOffice": null,
+    "TransportDetails": [
+      {
+        "ComplementaryInformation": null,
+        "SealInformation": null,
+        "TransportUnitCode": "2",
+        "IdentityOfTransportUnits": "GROUPAGE"
+      }
+    ],
+    "TransportMode": {
+      "ComplementaryInformation": null,
+      "TransportModeCode": "3"
+    },
+    "ExciseMovementEad": null,
+    "HeaderEadEsad": {
+      "DestinationTypeCode": 1,
+      "JourneyTime": "D05",
+      "TransportArrangement": 2,
+      "ChangedTransportArrangement": 2
+    },
+    "BodyEadEsad": [
+      {
+        "AlcoholicStrengthByVolumeInPercentage": "13.00",
+        "BrandNameOfProducts": null,
+        "DesignationOfOrigin": {
+          "_content_": "BOURGOGNE COTE D'OR BLANC",
+          "__language": "fr"
+        },
+        "IndependentSmallProducersDeclaration": null,
+        "FiscalMarkUsedFlag": 0,
+        "CodeCompl": "7527",
+        "Quantity": "162.00",
+        "BodyRecordUniqueReference": "1",
+        "CommercialDescription": {
+          "_content_": "216 (12 btles par Carton ) x BACHELET-MONNOT Bourgogne Côte D’or Blanc 2024 - Lot 64615",
+          "__language": "fr"
+        },
+        "ExciseProductCode": "W200",
+        "FiscalMark": null,
+        "CnCode": "22042113",
+        "WineProduct": {
+          "OtherInformation": null,
+          "WineProductCategory": "3"
+        },
+        "Package": [
+          {
+            "KindOfPackages": "CT",
+            "NumberOfPackages": "18",
+            "SealInformation": null
+          }
+        ],
+        "MaturationPeriodOrAgeOfProducts": null,
+        "GrossMass": "324.00",
+        "NetMass": "162.00"
+      },
+      {
+        "AlcoholicStrengthByVolumeInPercentage": "13.00",
+        "BrandNameOfProducts": null,
+        "DesignationOfOrigin": {
+          "_content_": "BOURGOGNE COTE D'OR BLANC",
+          "__language": "fr"
+        },
+        "IndependentSmallProducersDeclaration": null,
+        "FiscalMarkUsedFlag": 0,
+        "CodeCompl": "7527",
+        "Quantity": "4.50",
+        "BodyRecordUniqueReference": "2",
+        "CommercialDescription": {
+          "_content_": "6 (6 btles par Carton ) x BACHELET-MONNOT Bourgogne Côte D’or Blanc 2024 - Lot 64615",
+          "__language": "fr"
+        },
+        "ExciseProductCode": "W200",
+        "FiscalMark": null,
+        "CnCode": "22042113",
+        "WineProduct": {
+          "OtherInformation": null,
+          "WineProductCategory": "3"
+        },
+        "Package": [
+          {
+            "KindOfPackages": "CT",
+            "NumberOfPackages": "1",
+            "SealInformation": null
+          }
+        ],
+        "MaturationPeriodOrAgeOfProducts": null,
+        "GrossMass": "9.00",
+        "NetMass": "4.50"
+      },
+      {
+        "AlcoholicStrengthByVolumeInPercentage": "13.00",
+        "BrandNameOfProducts": null,
+        "DesignationOfOrigin": {
+          "_content_": "SANTENAY BLANC",
+          "__language": "fr"
+        },
+        "IndependentSmallProducersDeclaration": null,
+        "FiscalMarkUsedFlag": 0,
+        "CodeCompl": "2258",
+        "Quantity": "13.50",
+        "BodyRecordUniqueReference": "3",
+        "CommercialDescription": {
+          "_content_": "18 (6 btles par Carton ) x BACHELET-MONNOT Santenay Blanc 2024 - Lot 64637",
+          "__language": "fr"
+        },
+        "ExciseProductCode": "W200",
+        "FiscalMark": null,
+        "CnCode": "22042113",
+        "WineProduct": {
+          "OtherInformation": null,
+          "WineProductCategory": "3"
+        },
+        "Package": [
+          {
+            "KindOfPackages": "CT",
+            "NumberOfPackages": "3",
+            "SealInformation": null
+          }
+        ],
+        "MaturationPeriodOrAgeOfProducts": null,
+        "GrossMass": "27.00",
+        "NetMass": "13.50"
+      },
+      {
+        "AlcoholicStrengthByVolumeInPercentage": "13.00",
+        "BrandNameOfProducts": null,
+        "DesignationOfOrigin": {
+          "_content_": "MARANGES 1ER CRU BLANC",
+          "__language": "fr"
+        },
+        "IndependentSmallProducersDeclaration": null,
+        "FiscalMarkUsedFlag": 0,
+        "CodeCompl": "2243",
+        "Quantity": "45.00",
+        "BodyRecordUniqueReference": "4",
+        "CommercialDescription": {
+          "_content_": "60 (12 btles par Carton ) x BACHELET-MONNOT Maranges 1er Cru La Fussière Blanc 2024 - Lot 64629",
+          "__language": "fr"
+        },
+        "ExciseProductCode": "W200",
+        "FiscalMark": null,
+        "CnCode": "22042113",
+        "WineProduct": {
+          "OtherInformation": null,
+          "WineProductCategory": "3"
+        },
+        "Package": [
+          {
+            "KindOfPackages": "CT",
+            "NumberOfPackages": "5",
+            "SealInformation": null
+          }
+        ],
+        "MaturationPeriodOrAgeOfProducts": null,
+        "GrossMass": "90.00",
+        "NetMass": "45.00"
+      },
+      {
+        "AlcoholicStrengthByVolumeInPercentage": "13.00",
+        "BrandNameOfProducts": null,
+        "DesignationOfOrigin": {
+          "_content_": "CHASSAGNE-MONTRACHET BLANC",
+          "__language": "fr"
+        },
+        "IndependentSmallProducersDeclaration": null,
+        "FiscalMarkUsedFlag": 0,
+        "CodeCompl": "2232",
+        "Quantity": "135.00",
+        "BodyRecordUniqueReference": "5",
+        "CommercialDescription": {
+          "_content_": "180 (12 btles par Carton ) x BACHELET-MONNOT Chassagne Montrachet Blanc 2024 - Lot 64621",
+          "__language": "fr"
+        },
+        "ExciseProductCode": "W200",
+        "FiscalMark": null,
+        "CnCode": "22042113",
+        "WineProduct": {
+          "OtherInformation": null,
+          "WineProductCategory": "3"
+        },
+        "Package": [
+          {
+            "KindOfPackages": "CT",
+            "NumberOfPackages": "15",
+            "SealInformation": null
+          }
+        ],
+        "MaturationPeriodOrAgeOfProducts": null,
+        "GrossMass": "270.00",
+        "NetMass": "135.00"
+      },
+      {
+        "AlcoholicStrengthByVolumeInPercentage": "13.00",
+        "BrandNameOfProducts": null,
+        "DesignationOfOrigin": {
+          "_content_": "PULIGNY-MONTRACHET BLANC",
+          "__language": "fr"
+        },
+        "IndependentSmallProducersDeclaration": null,
+        "FiscalMarkUsedFlag": 0,
+        "CodeCompl": "2256",
+        "Quantity": "63.00",
+        "BodyRecordUniqueReference": "6",
+        "CommercialDescription": {
+          "_content_": "84 (12 btles par Carton ) x BACHELET-MONNOT Puligny Montrachet 2024 - Lot 64635",
+          "__language": "fr"
+        },
+        "ExciseProductCode": "W200",
+        "FiscalMark": null,
+        "CnCode": "22042113",
+        "WineProduct": {
+          "OtherInformation": null,
+          "WineProductCategory": "3"
+        },
+        "Package": [
+          {
+            "KindOfPackages": "CT",
+            "NumberOfPackages": "7",
+            "SealInformation": null
+          }
+        ],
+        "MaturationPeriodOrAgeOfProducts": null,
+        "GrossMass": "126.00",
+        "NetMass": "63.00"
+      },
+      {
+        "AlcoholicStrengthByVolumeInPercentage": "13.50",
+        "BrandNameOfProducts": null,
+        "DesignationOfOrigin": {
+          "_content_": "BATARD-MONTRACHET",
+          "__language": "fr"
+        },
+        "IndependentSmallProducersDeclaration": null,
+        "FiscalMarkUsedFlag": 0,
+        "CodeCompl": "1224",
+        "Quantity": "1.50",
+        "BodyRecordUniqueReference": "7",
+        "CommercialDescription": {
+          "_content_": "2 (2 btles par Carton ) x BACHELET-MONNOT Bâtard Montrachet Grand Cru 2024 - Lot 64619",
+          "__language": "fr"
+        },
+        "ExciseProductCode": "W200",
+        "FiscalMark": null,
+        "CnCode": "22042113",
+        "WineProduct": {
+          "OtherInformation": null,
+          "WineProductCategory": "3"
+        },
+        "Package": [
+          {
+            "KindOfPackages": "CT",
+            "NumberOfPackages": "1",
+            "SealInformation": null
+          }
+        ],
+        "MaturationPeriodOrAgeOfProducts": null,
+        "GrossMass": "3.00",
+        "NetMass": "1.50"
+      },
+      {
+        "AlcoholicStrengthByVolumeInPercentage": "14.00",
+        "BrandNameOfProducts": null,
+        "DesignationOfOrigin": {
+          "_content_": "BOURGOGNE ROUGE",
+          "__language": "fr"
+        },
+        "IndependentSmallProducersDeclaration": null,
+        "FiscalMarkUsedFlag": 0,
+        "CodeCompl": "6396",
+        "Quantity": "54.00",
+        "BodyRecordUniqueReference": "8",
+        "CommercialDescription": {
+          "_content_": "72 (12 btles par Carton ) x BACHELET-MONNOT Bourgogne Rouge 2024 - Lot 64617",
+          "__language": "fr"
+        },
+        "ExciseProductCode": "W200",
+        "FiscalMark": null,
+        "CnCode": "22042143",
+        "WineProduct": {
+          "OtherInformation": null,
+          "WineProductCategory": "3"
+        },
+        "Package": [
+          {
+            "KindOfPackages": "CT",
+            "NumberOfPackages": "6",
+            "SealInformation": null
+          }
+        ],
+        "MaturationPeriodOrAgeOfProducts": null,
+        "GrossMass": "108.00",
+        "NetMass": "54.00"
+      },
+      {
+        "AlcoholicStrengthByVolumeInPercentage": "13.50",
+        "BrandNameOfProducts": null,
+        "DesignationOfOrigin": {
+          "_content_": "MARANGES 1ER CRU CLOS DE LA FUSSIERE ROUGE",
+          "__language": "fr"
+        },
+        "IndependentSmallProducersDeclaration": null,
+        "FiscalMarkUsedFlag": 0,
+        "CodeCompl": "2337",
+        "Quantity": "72.00",
+        "BodyRecordUniqueReference": "9",
+        "CommercialDescription": {
+          "_content_": "96 (12 btles par Carton ) x BACHELET-MONNOT Maranges 1er Cru La Fussière Rouge 2024 - Lot 64627",
+          "__language": "fr"
+        },
+        "ExciseProductCode": "W200",
+        "FiscalMark": null,
+        "CnCode": "22042143",
+        "WineProduct": {
+          "OtherInformation": null,
+          "WineProductCategory": "3"
+        },
+        "Package": [
+          {
+            "KindOfPackages": "CT",
+            "NumberOfPackages": "8",
+            "SealInformation": null
+          }
+        ],
+        "MaturationPeriodOrAgeOfProducts": null,
+        "GrossMass": "144.00",
+        "NetMass": "72.00"
+      },
+      {
+        "AlcoholicStrengthByVolumeInPercentage": "13.50",
+        "BrandNameOfProducts": null,
+        "DesignationOfOrigin": {
+          "_content_": "MARANGES 1ER CRU ROUGE",
+          "__language": "fr"
+        },
+        "IndependentSmallProducersDeclaration": null,
+        "FiscalMarkUsedFlag": 0,
+        "CodeCompl": "2337",
+        "Quantity": "27.00",
+        "BodyRecordUniqueReference": "10",
+        "CommercialDescription": {
+          "_content_": "36 (12 btles par Carton ) x BACHELET-MONNOT Maranges 1er Cru Clos de la Boutière 2024 - Lot 64625",
+          "__language": "fr"
+        },
+        "ExciseProductCode": "W200",
+        "FiscalMark": null,
+        "CnCode": "22042143",
+        "WineProduct": {
+          "OtherInformation": null,
+          "WineProductCategory": "3"
+        },
+        "Package": [
+          {
+            "KindOfPackages": "CT",
+            "NumberOfPackages": "3",
+            "SealInformation": null
+          }
+        ],
+        "MaturationPeriodOrAgeOfProducts": null,
+        "GrossMass": "54.00",
+        "NetMass": "27.00"
+      },
+      {
+        "AlcoholicStrengthByVolumeInPercentage": "13.00",
+        "BrandNameOfProducts": null,
+        "DesignationOfOrigin": {
+          "_content_": "MARANGES 1ER CRU ROUGE",
+          "__language": "fr"
+        },
+        "IndependentSmallProducersDeclaration": null,
+        "FiscalMarkUsedFlag": 0,
+        "CodeCompl": "2337",
+        "Quantity": "18.00",
+        "BodyRecordUniqueReference": "11",
+        "CommercialDescription": {
+          "_content_": "24 (12 btles par Carton ) x BACHELET-MONNOT Maranges 1er Cru Les Clos Roussots 2024 - Lot 64623",
+          "__language": "fr"
+        },
+        "ExciseProductCode": "W200",
+        "FiscalMark": null,
+        "CnCode": "22042143",
+        "WineProduct": {
+          "OtherInformation": null,
+          "WineProductCategory": "3"
+        },
+        "Package": [
+          {
+            "KindOfPackages": "CT",
+            "NumberOfPackages": "2",
+            "SealInformation": null
+          }
+        ],
+        "MaturationPeriodOrAgeOfProducts": null,
+        "GrossMass": "36.00",
+        "NetMass": "18.00"
+      },
+      {
+        "AlcoholicStrengthByVolumeInPercentage": "13.00",
+        "BrandNameOfProducts": null,
+        "DesignationOfOrigin": {
+          "_content_": "MARANGES 1ER CRU ROUGE",
+          "__language": "fr"
+        },
+        "IndependentSmallProducersDeclaration": null,
+        "FiscalMarkUsedFlag": 0,
+        "CodeCompl": "2337",
+        "Quantity": "4.50",
+        "BodyRecordUniqueReference": "12",
+        "CommercialDescription": {
+          "_content_": "6 (6 btles par Carton ) x BACHELET-MONNOT Maranges 1er Cru Les Clos Roussots 2024 - Lot 64623",
+          "__language": "fr"
+        },
+        "ExciseProductCode": "W200",
+        "FiscalMark": null,
+        "CnCode": "22042143",
+        "WineProduct": {
+          "OtherInformation": null,
+          "WineProductCategory": "3"
+        },
+        "Package": [
+          {
+            "KindOfPackages": "CT",
+            "NumberOfPackages": "1",
+            "SealInformation": null
+          }
+        ],
+        "MaturationPeriodOrAgeOfProducts": null,
+        "GrossMass": "9.00",
+        "NetMass": "4.50"
+      },
+      {
+        "AlcoholicStrengthByVolumeInPercentage": "13.00",
+        "BrandNameOfProducts": null,
+        "DesignationOfOrigin": {
+          "_content_": "POMMARD",
+          "__language": "fr"
+        },
+        "IndependentSmallProducersDeclaration": null,
+        "FiscalMarkUsedFlag": 0,
+        "CodeCompl": "2344",
+        "Quantity": "18.00",
+        "BodyRecordUniqueReference": "13",
+        "CommercialDescription": {
+          "_content_": "24 (12 btles par Carton ) x BACHELET-MONNOT Pommard 2024 - Lot 64633",
+          "__language": "fr"
+        },
+        "ExciseProductCode": "W200",
+        "FiscalMark": null,
+        "CnCode": "22042143",
+        "WineProduct": {
+          "OtherInformation": null,
+          "WineProductCategory": "3"
+        },
+        "Package": [
+          {
+            "KindOfPackages": "CT",
+            "NumberOfPackages": "2",
+            "SealInformation": null
+          }
+        ],
+        "MaturationPeriodOrAgeOfProducts": null,
+        "GrossMass": "36.00",
+        "NetMass": "18.00"
+      }
+    ],
+    "ConsignorTrader": {
+      "TraderName": "DIRECT DOMAINES DISTRIBUTION",
+      "City": "MEURSANGES",
+      "Postcode": "21200",
+      "StreetName": "1 Route de Géanges - Château de  Laborde LABORDE AU CHATEAU ",
+      "Country": "FR",
+      "TraderExciseNumber": "FR001117E0337"
+    },
+    "ConsigneeTrader": {
+      "Traderid": "FR001117E0337",
+      "TraderName": "XXX",
+      "StreetName": "XXX",
+      "Postcode": "123",
+      "City": "XXX"
+    },
+    "CompetentAuthorityDispatchOffice": {
+      "ReferenceNumber": "FR859241"
+    },
+    "Attributes": {
+      "SubmissionMessageType": 1,
+      "DeferredSubmissionFlag": 0
+    },
+    "EadEsad": {
+      "DateOfDispatch": "2026-11-04",
+      "InvoiceDate": "2026-11-04",
+      "InvoiceNumber": "A26000161",
+      "LocalReferenceNumber": "A26000161",
+      "OriginTypeCode": 1,
+      "TimeOfDispatch": "10:15:00"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "entreposage": [
+    { "numero": "FR001117E0337", "lieuSeed": { "raisonSociale": "DIRECT DOMAINES DISTRIBUTION", "nomVoie": "CHATEAU DE LABORDE", "codePostal": "21200", "commune": "MEURSANGES", "codePays": "FR" }, "bureauRattachement": { "codeUE": "FR859241" } },
+    { "numero": "FR101117E0337", "lieuSeed": { "raisonSociale": "DIRECT DOMAINES DISTRIBUTION", "numeroVoie": "5", "nomVoie": "DU CHAMP DU BOIS", "codePostal": "21200", "commune": "SAINTE-MARIE-LA-BLANCHE", "codePays": "FR" }, "bureauRattachement": { "codeUE": "FR859241" } },
+    { "numero": "FR201117E0337", "lieuSeed": { "raisonSociale": "DIRECT DOMAINES DISTRIBUTION", "nomVoie": "DE CHAUMERGY", "codePostal": "21200", "commune": "BEAUNE", "codePays": "FR" }, "bureauRattachement": { "codeUE": "FR859241" } },
+    { "numero": "FR301117E0337", "lieuSeed": { "raisonSociale": "DIRECT DOMAINES DISTRIBUTION", "nomVoie": "GASTON CHEVROLET", "codePostal": "21200", "commune": "BEAUNE", "codePays": "FR" }, "bureauRattachement": { "codeUE": "FR859241" } },
+    { "numero": "FR401117E0337", "lieuSeed": { "raisonSociale": "DIRECT DOMAINES DISTRIBUTION", "numeroVoie": "2", "nomVoie": "LIEU-DIT HAMEAU DE REUILLEE", "codePostal": "21200", "commune": "MARIGNY-LES-REULLEE", "codePays": "FR" }, "bureauRattachement": { "codeUE": "FR859241" } }
+  ]
+}

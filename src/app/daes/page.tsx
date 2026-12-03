@@ -1,0 +1,8 @@
+import Link from "next/link";
+import { DeleteDaeButton } from "@/components/delete-dae-button";
+import { getDaes } from "@/lib/demo-store";
+export const dynamic = "force-dynamic";
+export default function DaesPage() {
+  const rows = getDaes();
+  return <div className="workbench"><div className="workbench-toolbar"><div><span className="page-eyebrow">PRÉPARATION DES DÉCLARATIONS</span><h2>DAE</h2><p>Chaque DAE est une copie indépendante de sa commande d’origine.</p></div><Link className="primary-link" href="/orders">Créer depuis une commande →</Link></div><div className="table-scroll"><table className="data-table"><thead><tr><th>DAE</th><th>Opération</th><th>Commande d’origine</th><th>Destinataire</th><th>Articles</th><th>Dernière modification</th><th>Actions</th></tr></thead><tbody>{rows.map((row) => <tr key={row.id}><td><Link className="text-link" href={`/daes/${row.id}`}>DAE-{String(row.id).padStart(6, "0")}</Link></td><td>{row.operation_type}</td><td><Link className="text-link" href={`/orders/${row.order_id}`}>{row.order_id}</Link></td><td>{String(JSON.parse(row.payload).RECIPIENT_NAME ?? "—")}</td><td>{row.article_count}</td><td>{new Intl.DateTimeFormat("fr-FR", { dateStyle: "short", timeStyle: "short", timeZone: "Europe/Paris" }).format(new Date(row.updated_at))}</td><td><div className="dae-row-actions"><Link className="dae-edit-button" href={`/daes/${row.id}`}>Modifier</Link><DeleteDaeButton id={String(row.id)} version={row.version} /></div></td></tr>)}{!rows.length && <tr><td colSpan={7}>Aucun DAE. Sélectionnez une commande pour créer votre premier DAE.</td></tr>}</tbody></table></div></div>;
+}
